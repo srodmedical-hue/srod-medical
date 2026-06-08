@@ -1,0 +1,166 @@
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+.site { width: 100%; background: var(--color-background-primary); }
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 32px; border-bottom: 0.5px solid var(--color-border-tertiary); background: var(--color-background-primary); }
+.logo { font-size: 18px; font-weight: 500; color: var(--color-text-primary); }
+.logo span { color: #1A3A5C; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { font-size: 13px; color: var(--color-text-secondary); text-decoration: none; cursor: pointer; }
+.hero { padding: 64px 32px 48px; background: #1A3A5C; color: white; }
+.hero-label { font-size: 11px; letter-spacing: 2px; opacity: 0.7; margin-bottom: 16px; text-transform: uppercase; }
+.hero h1 { font-size: 26px; font-weight: 500; line-height: 1.5; margin-bottom: 16px; }
+.hero p { font-size: 13px; line-height: 1.9; opacity: 0.85; max-width: 480px; margin-bottom: 28px; }
+.hero-btn { display: inline-flex; align-items: center; gap: 8px; background: #E8A020; color: white; padding: 10px 20px; border-radius: 6px; font-size: 13px; font-weight: 500; cursor: pointer; border: none; }
+.accent-bar { height: 3px; background: #E8A020; width: 100%; }
+.section { padding: 48px 32px; }
+.section-label { font-size: 11px; letter-spacing: 2px; color: #1A3A5C; margin-bottom: 8px; text-transform: uppercase; font-weight: 500; }
+.section h2 { font-size: 20px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 8px; }
+.section > p { font-size: 13px; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: 24px; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 24px; }
+.service-card { background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 20px 16px; border: 0.5px solid var(--color-border-tertiary); }
+.service-icon { width: 36px; height: 36px; background: #EBF2FA; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+.service-icon i { font-size: 18px; color: #1A3A5C; }
+.service-card h3 { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 6px; }
+.service-card p { font-size: 12px; color: var(--color-text-secondary); line-height: 1.6; margin: 0; }
+.strengths { background: var(--color-background-secondary); }
+.strength-list { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+.strength-item { display: flex; align-items: flex-start; gap: 16px; padding: 16px; background: var(--color-background-primary); border-radius: var(--border-radius-md); border: 0.5px solid var(--color-border-tertiary); }
+.strength-num { width: 32px; height: 32px; border-radius: 50%; background: #1A3A5C; color: white; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500; flex-shrink: 0; }
+.strength-item h3 { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 4px; }
+.strength-item p { font-size: 12px; color: var(--color-text-secondary); line-height: 1.6; margin: 0; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+.about-card { background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 20px; border: 0.5px solid var(--color-border-tertiary); }
+.about-card h3 { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+.about-card p { font-size: 12px; color: var(--color-text-secondary); line-height: 1.8; margin: 0; }
+.contact-section { background: #1A3A5C; padding: 48px 32px; }
+.contact-section .section-label { color: #E8A020; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-top: 24px; }
+.contact-item { background: rgba(255,255,255,0.08); border-radius: var(--border-radius-md); padding: 16px; border: 0.5px solid rgba(255,255,255,0.15); }
+.contact-item i { font-size: 20px; color: #E8A020; margin-bottom: 8px; display: block; }
+.contact-item p { font-size: 12px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+.contact-item span { font-size: 13px; color: white; font-weight: 500; }
+.footer { padding: 20px 32px; border-top: 0.5px solid var(--color-border-tertiary); display: flex; justify-content: space-between; align-items: center; }
+.footer p { font-size: 11px; color: var(--color-text-secondary); }
+</style>
+
+<div class="site">
+  <div class="accent-bar"></div>
+  <nav class="nav">
+    <div class="logo">合同会社<span> SROD</span></div>
+    <div class="nav-links">
+      <a>事業内容</a>
+      <a>会社概要</a>
+      <a>強み</a>
+      <a>お問い合わせ</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <p class="hero-label">Medical Device Solutions</p>
+    <h1>医療現場の課題を<br>最適なソリューションで解決する</h1>
+    <p>合同会社SRODは、医療機器のレンタル・リース事業を中核に、医療コンサルティング・人材派遣支援を通じて、医療機関の運営効率化と医療の質向上に貢献します。</p>
+    <button class="hero-btn"><i class="ti ti-arrow-right" aria-hidden="true"></i>サービスを見る</button>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Services</p>
+    <h2>事業内容</h2>
+    <p>医療現場のニーズに応える4つのサービスを提供しています。</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-building-hospital" aria-hidden="true"></i></div>
+        <h3>医療機器レンタル・リース</h3>
+        <p>脊椎用手術器具・鋼製小物等を初期費用なしでご利用いただけます。メンテナンスも一括対応。</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-chart-line" aria-hidden="true"></i></div>
+        <h3>医療コンサルティング</h3>
+        <p>臨床経験と専門知識をもとに、医療機関の運営課題・機器選定・業務効率化を支援します。</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-users" aria-hidden="true"></i></div>
+        <h3>医療人材派遣支援</h3>
+        <p>看護師・医療スタッフの紹介・派遣支援。現場経験に基づいた精度の高いマッチングが強みです。</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-tool" aria-hidden="true"></i></div>
+        <h3>医療機器開発</h3>
+        <p>脊椎外科専門医の監修のもと、鋼製器具の設計・開発・OEM製造を行います。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section strengths">
+    <p class="section-label">Strengths</p>
+    <h2>当社の強み</h2>
+    <p>医療現場を知るプロフェッショナルが運営する会社だからこそできる、きめ細かいサポートを提供します。</p>
+    <div class="strength-list">
+      <div class="strength-item">
+        <div class="strength-num">1</div>
+        <div>
+          <h3>臨床経験に裏打ちされた現場目線</h3>
+          <p>代表者は看護師として医療現場に長年従事。脊椎外科専門医が医療アドバイザーとして参画し、現場の実態を熟知したサービス提供が可能です。</p>
+        </div>
+      </div>
+      <div class="strength-item">
+        <div class="strength-num">2</div>
+        <div>
+          <h3>初期コストゼロで最新器具を導入</h3>
+          <p>購入では負担の大きい手術用鋼製器具をレンタル・リース形式で提供。クリニック・中小病院でも最新器具をご利用いただけます。</p>
+        </div>
+      </div>
+      <div class="strength-item">
+        <div class="strength-num">3</div>
+        <div>
+          <h3>ワンストップ対応</h3>
+          <p>機器の選定・導入・メンテナンス・スタッフ教育までを一括して対応。医療機関の管理負担を大幅に軽減します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label">About</p>
+    <h2>会社概要</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3><i class="ti ti-building" style="font-size:16px;color:#1A3A5C" aria-hidden="true"></i> 基本情報</h3>
+        <p>
+          会社名：合同会社SROD<br>
+          代表社員：高橋由美<br>
+          所在地：大阪市阿倍野区<br>
+          設立：2025年<br>
+          メール：srod.medical@gmail.com
+        </p>
+      </div>
+      <div class="about-card">
+        <h3><i class="ti ti-clipboard-list" style="font-size:16px;color:#1A3A5C" aria-hidden="true"></i> 事業目的</h3>
+        <p>医療機器のレンタル・リース事業、医療コンサルティング、医療人材派遣支援、医療機器の開発・販売を通じて医療現場の発展に貢献する。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-section">
+    <p class="section-label">Contact</p>
+    <h2 style="color:white;font-size:20px;font-weight:500;margin-bottom:8px;">お問い合わせ</h2>
+    <p style="color:rgba(255,255,255,0.75);font-size:13px;margin-bottom:0;">サービスに関するご質問・ご相談はお気軽にご連絡ください。</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <i class="ti ti-mail" aria-hidden="true"></i>
+        <p>メール</p>
+        <span>srod.medical@gmail.com</span>
+      </div>
+      <div class="contact-item">
+        <i class="ti ti-clock" aria-hidden="true"></i>
+        <p>受付時間</p>
+        <span>平日 9:00〜17:00</span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 合同会社SROD. All rights reserved.</p>
+    <p>大阪市阿倍野区</p>
+  </footer>
+</div>
